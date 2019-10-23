@@ -9,3 +9,9 @@ This will describe steps of increased detail added in over possibly multiple rel
 4) There should be statistics added in as well for what you've selected. such as showing a percentage of failed minions having the same error as well as hard numbers of exact number of minions failing from this error.
 4) Return the minion and master logs respectively depending on the error. These should be a new job and not always being copied to SSE, if you are always syncing logs it will bog down the cluster but on request in the health report section is valuable to get more detail quickly.
 ***
+### Credit
+Author: Alan Cugler
+Verbally discussed by Paul Bailey, Gary Richmond, and Alan Cugler
+
+Notes:
+- was 
